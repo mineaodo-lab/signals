@@ -169,7 +169,7 @@ def report(res):
 def send(text):
     r = requests.post(f"https://api.telegram.org/bot{TOKEN}/sendMessage",
                       data={"chat_id": CHAT_ID, "text": text}, timeout=20)
-    print("Telegram:", r.status_code)
+        print("Telegram:", r.status_code, r.text)
     return r.status_code == 200
 
 def main():
