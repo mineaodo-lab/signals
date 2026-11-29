@@ -2,7 +2,7 @@ import os, json, requests
 from datetime import datetime, timezone
 
 TOKEN = os.environ["TOKEN"]
-CHAT_ID = os.environ["CHAT_ID"]
+CHAT_ID = "8858163900"
 BALANCE, RISK_PCT = 999, 1.0
 PERIODS = [5, 8, 13, 21, 50, 100, 200]
 # naam: (yahoo, market, mode, lot, decimals)
