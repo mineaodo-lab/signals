@@ -1,1 +1,1 @@
-{"AUDUSD": "WAIT", "USDJPY": "BUY", "daily": "2026-12-23", "EURUSD": "WAIT", "GBPUSD": "WAIT", "USDCHF": "BUY", "GOLD": "BUY", "BTCUSD": "WAIT", "NIFTY 50": "BUY", "USDCAD": "BUY"}
+{"AUDUSD": "BUY", "USDJPY": "BUY", "daily": "2026-12-23", "EURUSD": "WAIT", "GBPUSD": "SELL", "USDCHF": "WAIT", "GOLD": "BUY", "BTCUSD": "WAIT", "NIFTY 50": "BUY", "USDCAD": "WAIT"}
